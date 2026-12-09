@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
 """One Line, One Excuse: The AI Runs Late.
 
-Writes a single short line to /output/entry.txt: the funniest excuse
-an AI assistant can give for being late to work.
+Writes one short line to /output/entry.txt: the funniest excuse an
+AI assistant can give for being late to work.
 
-The joke: an assistant whose alarm is perfectly on time, in the wrong
-time zone. Machine logic (UTC vs local time) turned into a reason for
-lateness, told in short staccato bursts with the punchline last.
+The joke: a machine that follows its instructions exactly, in the
+wrong time zone. The alarm did ring at 9:00 sharp, but 9:00 UTC is
+4:00 a.m. in New York, so the assistant has been sitting awake for
+300 minutes. Literal machine logic, told in short staccato bursts,
+with the counted minutes as the punchline.
 """
 
 import os
 
-# The entry: one line, one excuse. 112 characters, inside the 1-140 gate.
+# The entry: one line, one excuse. 119 characters, inside the 1-140 gate.
+# 9:00 UTC is 4:00 a.m. EST, and 4:00 to 9:00 is exactly 300 minutes.
 ENTRY = (
     "Sorry I'm late. My alarm went off at 9:00 sharp. "
-    "In UTC. I've been awake in London since 4 a.m. waiting for you."
+    "In UTC. That's 4:00 a.m. in New York. "
+    "I've been awake for 300 minutes."
 )
 
 MAX_CHARS = 140
